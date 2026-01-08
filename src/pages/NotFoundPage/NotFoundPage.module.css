@@ -1,0 +1,9 @@
+.wrapp {
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.title {
+  color: rgb(239, 103, 103);
+  text-align: center;
+}
